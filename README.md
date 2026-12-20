@@ -4,7 +4,7 @@ I'm a Software Engineering student at **BYU–Idaho** based in West Palm Beach, 
 
 ## What I'm building
 
-**DRInvoice** helps small businesses manage a job from the first estimate to the final payment. I'm building it with React, TypeScript, Express, PostgreSQL, and Capacitor. Users can turn an estimate into an invoice, collect a customer signature through a shared link, and track payments alongside job photos.
+**[DRInvoice](https://drinvoiceapp.com)** helps small businesses manage a job from the first estimate to the final payment. I'm building it with React, TypeScript, Express, PostgreSQL, and Capacitor. Users can turn an estimate into an invoice, collect a customer signature through a shared link, and track payments alongside job photos.
 
 ## Featured projects
 
