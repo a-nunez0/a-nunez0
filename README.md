@@ -1,36 +1,35 @@
-# Hey, I'm Alvaro 👋
+# Hey, I'm Alvaro Nuñez 👋
 
-🎓 Software Engineering student at **BYU–Idaho**  
-💻 Interested in full-stack, mobile, and backend development  
-🚀 Currently building **HandUP**, a volunteer coordination platform  
-📍 West Palm Beach, Florida  
-🐛 I build apps & break them until they work 😂
+I'm a Software Engineering student at **BYU–Idaho** based in West Palm Beach, Florida. I build web and mobile apps with JavaScript and TypeScript, and I'm looking for internship and entry-level software engineering opportunities.
 
-## 🛠️ Technologies
+## What I'm building
 
-JavaScript • Node.js • Express • React Native • Expo • MongoDB • Firebase • Git • GitHub
+**DRInvoice** helps small businesses manage a job from the first estimate to the final payment. I'm building it with React, TypeScript, Express, PostgreSQL, and Capacitor. Users can turn an estimate into an invoice, collect a customer signature through a shared link, and track payments alongside job photos.
 
-## Recent Work
+## Featured projects
 
-### God Speed Services
-Responsive website built for a local home improvement business serving Utah County.
+### [CSE Motors](https://github.com/a-nunez0/cardealership340)
 
-- Built with HTML, CSS, and JavaScript
-- Responsive design for desktop and mobile
-- Interactive project gallery and hero carousel
-- Direct quote/contact functionality
+I built a dealership demo where customers can browse available vehicles and send inquiries. Staff can also see sold vehicles and edit listings. I wrote regression tests for login, role permissions, and form validation.
 
-🌐 [View Live Website](https://a-nunez0.github.io/god-speed/)  
-💻 [View Repository](https://github.com/a-nunez0/god-speed)
+**Node.js · Express · EJS · PostgreSQL**  
+[Try the demo](https://cardealership340-k8wn.onrender.com) · [Watch the walkthrough](https://youtu.be/1rZK_KoYXeI)
 
-## Projects
+### [God Speed Services](https://github.com/a-nunez0/god-speed)
 
-### 🤝 HandUP
-A volunteer coordination platform with web and React Native mobile applications powered by Firebase. Try HandUP https://handup-58832.web.app
+I built a responsive website for a home improvement business in Utah County. Visitors can browse completed projects and request a quote from their phone or computer.
 
-### 🚗 Car Collection API
-A REST API for managing vehicles and maintenance records using MongoDB, GitHub OAuth, and Swagger.
+**HTML · CSS · JavaScript**  
+[Visit the website](https://a-nunez0.github.io/god-speed/)
 
-## 📫 Let's Connect
+### [HandUP](https://handup-58832.web.app)
 
-I'm currently looking for opportunities to grow as a software engineer and gain professional development experience.
+A volunteer coordination platform with web and mobile apps that share a Firebase backend.
+
+**React Native · Expo · Firebase**
+
+### [Car Collection API](https://github.com/a-nunez0/car-collection-api)
+
+A REST API for tracking vehicles and maintenance records. It uses GitHub OAuth for sign-in and Swagger for interactive API documentation.
+
+**Node.js · MongoDB · GitHub OAuth · Swagger**
